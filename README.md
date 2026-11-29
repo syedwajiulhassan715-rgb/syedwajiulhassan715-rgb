@@ -10,8 +10,8 @@
 
 <img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami, focus, principles, shipped projects, and current work"/>
 
-**🏆 4 hackathon wins, 3 of them first place**<br/>
-<sub>1st · Hack-Nation Global AI Hackathon (Linz hub) &nbsp;|&nbsp; 1st · AIM Healthcare Hackathon Vienna (IBM challenge) &nbsp;|&nbsp; 1st · Talona track, Building Better Worlds 2026 &nbsp;|&nbsp; Winner · proximata Vienna</sub>
+**🏆 3× hackathon first place**<br/>
+<sub>Hack-Nation Global AI Hackathon (Linz hub) &nbsp;|&nbsp; AIM Healthcare Hackathon Vienna (IBM challenge) &nbsp;|&nbsp; Building Better Worlds 2026, Talona track (proximata Vienna)</sub>
 
 </div>
 
@@ -169,7 +169,6 @@ When a patient cancels, the agent ranks the waitlist with explainable scores, ca
 
 ## ✦ Currently
 
-- **Research:** can a World Action Model's imagination warn *before* a robot fails? SO-101 arm, π0.5 baseline (JKU Practical Work in AI)
 - **Embodied AI:** Vision-Language-Action models at JKU's Institute of Pervasive Computing and on the TU Wien Robotics Club VLA team
 - **Agents:** reliable, auditable agents and evaluation methods for AI systems
 - **Open to** AI/ML internships and working-student roles in Vienna / Austria
