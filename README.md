@@ -10,8 +10,8 @@
 
 <img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami, focus, principles, shipped projects, and current work"/>
 
-🏆 **1st** Hack-Nation Global AI Hackathon, Linz hub &nbsp;·&nbsp; **1st** AIM Healthcare Hackathon Vienna, clinical documentation (IBM challenge)<br/>
-**Winner** proximata Vienna &nbsp;·&nbsp; **Talona track winner** Building Better Worlds Hackathon 2026
+**🏆 4 hackathon wins, 3 of them first place**<br/>
+<sub>1st · Hack-Nation Global AI Hackathon (Linz hub) &nbsp;|&nbsp; 1st · AIM Healthcare Hackathon Vienna (IBM challenge) &nbsp;|&nbsp; 1st · Talona track, Building Better Worlds 2026 &nbsp;|&nbsp; Winner · proximata Vienna</sub>
 
 </div>
 
@@ -32,7 +32,7 @@
 **1,200 LIBERO episodes under visual and language perturbations.**
 Success drops from **81% to 12%** when the instruction's referent is removed, yet mean action confidence stays near **0.78** in every condition and barely separates success from failure. The model fails confidently, so a runtime monitor watching that signal would see nothing wrong.
 
-`OpenVLA` `LIBERO` `robustness` `failure prediction` `research paper`
+`OpenVLA` `LIBERO` `1,200 episodes` `failure prediction` `paper included`
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/> <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white"/>
 
@@ -137,16 +137,16 @@ When a patient cancels, the agent ranks the waitlist with explainable scores, ca
 <tr>
 <td width="50%" valign="top">
 
-**🧠 AI Systems:** agents, LLM integrations, evaluation, workflow automation<br/>
-**🔬 Applied ML:** robustness experiments, VLA evaluation, empirical analysis<br/>
-**⚙️ Backend:** APIs, event-driven systems, state machines, persistence
+**AI systems:** agents, LLM integrations, evaluation, workflow automation<br/>
+**Applied ML:** robustness experiments, VLA evaluation, empirical analysis<br/>
+**Backend:** APIs, event-driven systems, state machines, persistence
 
 </td>
 <td width="50%" valign="top">
 
-**🖥️ Product:** Next.js and React human-in-the-loop interfaces<br/>
-**📊 Data:** statistical testing, SPC, BI modelling, visual analysis<br/>
-**🔁 Automation:** Python pipelines, scheduled jobs, data aggregation
+**Product:** Next.js and React human-in-the-loop interfaces<br/>
+**Data:** statistical testing, SPC, BI modelling, visual analysis<br/>
+**Observability:** OpenTelemetry tracing, root-cause analysis
 
 </td>
 </tr>
@@ -169,22 +169,18 @@ When a patient cancels, the agent ranks the waitlist with explainable scores, ca
 
 ## ✦ Currently
 
-- 🦾 Vision-Language-Action models and embodied AI, at JKU's Institute of Pervasive Computing and on the TU Wien Robotics Club VLA team
-- 🧾 Reliable, auditable AI agents
-- 📏 Evaluation methods for AI systems
-- 🔁 AI-native workflow automation
-- 💼 Open to AI/ML internships and working-student roles in Vienna / Austria
+- **Research:** can a World Action Model's imagination warn *before* a robot fails? SO-101 arm, π0.5 baseline (JKU Practical Work in AI)
+- **Embodied AI:** Vision-Language-Action models at JKU's Institute of Pervasive Computing and on the TU Wien Robotics Club VLA team
+- **Agents:** reliable, auditable agents and evaluation methods for AI systems
+- **Open to** AI/ML internships and working-student roles in Vienna / Austria
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
-
----
 
 <div align="center">
 
 ### Build useful systems. Measure whether they actually work.
 
-<a href="https://www.linkedin.com/in/waji-ul-hassan-syed-48832035a/"><img src="https://img.shields.io/badge/LinkedIn-Waji_Ul_Hassan_Syed-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:syedwajiulhassan715@gmail.com"><img src="https://img.shields.io/badge/Gmail-syedwajiulhassan715@gmail.com-4F7CFF?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<sub>Vienna, Austria · <a href="https://www.linkedin.com/in/waji-ul-hassan-syed-48832035a/">LinkedIn</a> · <a href="mailto:syedwajiulhassan715@gmail.com">syedwajiulhassan715@gmail.com</a></sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F7CFF,45:1e3a8a,100:0f172a&height=110&section=footer" width="100%" alt=""/>
 
