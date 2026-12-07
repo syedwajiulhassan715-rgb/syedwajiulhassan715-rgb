@@ -3,6 +3,7 @@
 <img src="./assets/hero.svg" width="100%" alt="Waji Ul Hassan Syed, BSc AI at JKU Linz, Agentic AI and Evaluation, Vienna"/>
 
 <p>
+  <a href="https://syedwajiulhassan.vercel.app"><img src="https://img.shields.io/badge/Portfolio-syedwajiulhassan.vercel.app-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/waji-ul-hassan-syed-48832035a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:syedwajiulhassan715@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-4F7CFF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://rental-law-navigator.vercel.app"><img src="https://img.shields.io/badge/Live_demo-Locus-2DD4BF?style=for-the-badge&logo=vercel&logoColor=white" alt="Locus live demo"/></a>
