@@ -158,13 +158,13 @@ When a patient cancels, the agent ranks the waitlist with explainable scores, ca
 <div align="center">
 
 **Languages & ML**<br/>
-<img src="https://skillicons.dev/icons?i=python,typescript,javascript,java,pytorch,sklearn&theme=dark" alt="Languages and ML"/>
+<img src="https://skillicons.dev/icons?i=python,java,pytorch,sklearn&theme=dark" alt="Languages and ML"/>
 
 **Web & Backend**<br/>
 <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,fastapi,tailwind,prisma&theme=dark" alt="Web and backend"/>
 
 **Data & Infra**<br/>
-<img src="https://skillicons.dev/icons?i=postgres,sqlite,docker,git,github,vercel&theme=dark" alt="Data and infra"/>
+<img src="https://skillicons.dev/icons?i=sqlite,docker,git,github,vercel&theme=dark" alt="Data and infra"/>
 
 </div>
 
